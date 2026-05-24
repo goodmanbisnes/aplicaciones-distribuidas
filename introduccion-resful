@@ -1,0 +1,27 @@
+#### INTRODUCCIÓN - RESTUFL
+RESTful es un estilo de arquitectura web que permite a diferentes computadoras comunicarse entre sí a través de internet usando el protocolo HTTP. 
+Imagínalo como el menú de un restaurante: define reglas claras para que tu aplicación (cliente) pida datos o acciones al servidor. 
+Aquí tienes la nomenclatura de sus funciones principales (llamadas métodos HTTP) y su utilidad: Métodos HTTP Principales
+
+## GET
+Qué hace: Lee o consulta información. 
+Uso: Traer datos del servidor sin modificarlos. Ejemplo: Ver la lista de productos en una tienda.
+
+## POST
+Qué hace: Crea un nuevo registro.
+Uso: Enviar datos nuevos al servidor para guardarlos. Ejemplo: Registrar un usuario nuevo con su contraseña.
+
+## PUT
+Qué hace: Actualiza un registro completo.Uso: Reemplazar un dato existente con información nueva. Ejemplo: Modificar todo el perfil de un usuario.
+
+## PATCH
+Qué hace: Actualiza un registro parcialmente.Uso: Modificar solo un fragmento específico de un dato .Ejemplo: Cambiar únicamente la foto de perfil.
+
+## DELETE
+Qué hace: Elimina un registro.Uso: Borrar permanentemente un recurso del servidor.Ejemplo: Eliminar una publicación de tu cuenta.Estructura de las URLs (EndPoints)
+
+En RESTful, las direcciones web o rutas deben usar sustantivos en plural para identificar los recursos, nunca verbos. El tipo de acción lo define el método HTTP, no la URL.
+* GET /usuarios (Trae todos los usuarios)
+* GET /usuarios/5 (Trae solo al usuario con el ID 5)
+* POST /usuarios (Crea un usuario)
+* DELETE /usuarios/5 (Elimina al usuario 5)
