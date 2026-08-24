@@ -3,7 +3,7 @@ const crypto = require('crypto');
 const app = express();
 const PORT = 3000;
 
-app.use(express.json()); // Requerimiento: Parámetros en JSON [cite: 5]
+app.use(express.json()); // Requerimiento: Parámetros en JSON 
 
 // Función auxiliar para validar parámetros [cite: 7, 8]
 const validateParams = (req, requiredFields) => {
@@ -15,7 +15,7 @@ const validateParams = (req, requiredFields) => {
 
 // --- TAREAS A IMPLEMENTAR ---
 
-// i. mascaracteres [cite: 10]
+// i. mascaracteres 
 app.post('/mascaracteres', (req, res) => {
     const error = validateParams(req, ['str1', 'str2']);
     if (error) return res.status(400).json(error);
@@ -25,7 +25,7 @@ app.post('/mascaracteres', (req, res) => {
     res.json({ result });
 });
 
-// iii. numcaracteres [cite: 12]
+// iii. numcaracteres 
 app.post('/numcaracteres', (req, res) => {
     const error = validateParams(req, ['str']);
     if (error) return res.status(400).json(error);
@@ -33,7 +33,7 @@ app.post('/numcaracteres', (req, res) => {
     res.json({ length: req.body.str.length });
 });
 
-// iv. palindroma [cite: 13]
+// iv. palindroma 
 app.post('/palindroma', (req, res) => {
     const { str } = req.body;
     if (!str) return res.status(400).json({ error: "Cadena requerida" });
@@ -43,7 +43,7 @@ app.post('/palindroma', (req, res) => {
     res.json({ result: isPalindroma });
 });
 
-// vi. applysha256 [cite: 15]
+// vi. applysha256
 app.post('/applysha256', (req, res) => {
     const { str } = req.body;
     if (!str) return res.status(400).json({ error: "Cadena requerida" });
@@ -52,7 +52,7 @@ app.post('/applysha256', (req, res) => {
     res.json({ original: str, encriptada: hash });
 });
 
-// vii. verifysha256 [cite: 16, 17]
+// vii. verifysha256 
 app.post('/verifysha256', (req, res) => {
     const { cadena_normal, cadena_encriptada } = req.body;
     const hash = crypto.createHash('sha256').update(cadena_normal).digest('hex');
