@@ -1,0 +1,28 @@
+{
+  "name": "proyecto-restful",
+  "version": "1.0.0",
+  "description": "Practica restful - practica 3",
+  "homepage": "https://github.com/goodmanbisnes/p3-restful#readme",
+  "bugs": {
+    "url": "https://github.com/goodmanbisnes/p3-restful/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/goodmanbisnes/p3-restful.git"
+  },
+  "license": "ISC",
+  "author": "goodmanbisnes",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.9.1",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
